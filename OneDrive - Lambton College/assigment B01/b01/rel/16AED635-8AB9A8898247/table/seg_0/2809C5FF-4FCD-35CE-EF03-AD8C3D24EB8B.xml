@@ -1,0 +1,91 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="2809C5FF-4FCD-35CE-EF03-AD8C3D24EB8B" name="ASSIGNMENT">
+<createdBy>c0953504</createdBy>
+<createdTime>2025-01-14 16:02:31 UTC</createdTime>
+<generatorID>593BAA8B-B741-4835-759E-22125169415E</generatorID>
+<ownerDesignName>B01</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="employee_hours_worked" id="C5DFBAF0-33BC-EC53-422C-E3B56FA647AD">
+<createdBy>c0953504</createdBy>
+<createdTime>2025-01-14 16:02:31 UTC</createdTime>
+<generatorID>FBC4A14B-4FEC-C35D-CFD1-0518BB39722D</generatorID>
+<ownerDesignName>B01</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="EMPLOYEE_employee_id" id="67A494BC-D834-0341-60E8-F2293B928CEC">
+<createdBy>c0953504</createdBy>
+<createdTime>2025-01-14 16:02:31 UTC</createdTime>
+<generatorID>F7AC2664-79E2-14BC-C7E5-F10E0B4916DB</generatorID>
+<ownerDesignName>B01</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="9C8D1D30-3D68-97FA-B5FD-FB35A45003AE" referredColumn="D3BE8B3E-A691-2F56-EC0B-CBAA582E5F2F"/>
+</associations>
+</Column>
+<Column name="PROJECT_project_id" id="BF87C832-0C9D-AA9E-0E32-3E67BCD1008D">
+<createdBy>c0953504</createdBy>
+<createdTime>2025-01-14 16:02:31 UTC</createdTime>
+<generatorID>2237B3AB-FC4E-A9BF-539B-573B602E31FF</generatorID>
+<ownerDesignName>B01</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="C2CFA415-42CF-B654-445B-EFB9043BA168" referredColumn="2DEF64CD-C389-C4A6-9729-B3FDFCA60D44"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="2C27E8E0-4E97-67FC-F454-929A22F2590D" name="HOURS_PK">
+<createdBy>c0953504</createdBy>
+<createdTime>2025-01-14 16:02:31 UTC</createdTime>
+<generatorID>1BF45558-F782-0B56-5501-FCBE0DCD46D8</generatorID>
+<ownerDesignName>B01</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="67A494BC-D834-0341-60E8-F2293B928CEC"/>
+<colUsage columnID="BF87C832-0C9D-AA9E-0E32-3E67BCD1008D"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="22F6F7B7-682C-AEBB-D1F7-6DA7F9B61F16" name="HOURS_PROJECT_FK">
+<createdBy>c0953504</createdBy>
+<createdTime>2025-01-14 16:02:31 UTC</createdTime>
+<generatorID>D0A29232-26BE-E5A8-0601-68F3071C7D14</generatorID>
+<ownerDesignName>B01</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="BF87C832-0C9D-AA9E-0E32-3E67BCD1008D"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="DD52DC2F-FEEA-8366-15F8-29AC9894F4D8" name="HOURS_EMPLOYEE_FK">
+<createdBy>c0953504</createdBy>
+<createdTime>2025-01-14 16:02:31 UTC</createdTime>
+<generatorID>3FEF50E8-8150-3F1B-56F8-AFB0D5CA6A96</generatorID>
+<ownerDesignName>B01</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="67A494BC-D834-0341-60E8-F2293B928CEC"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>
